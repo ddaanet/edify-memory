@@ -4,6 +4,8 @@ description: "the uncram pass — crammed prose has three tells (multi-rule bloc
 metadata:
   node_type: memory
   type: feedback
+  originSessionId: 7f02d4b7-7d30-4ec0-9d73-2ba01637933b
+  modified: 2026-11-28T19:18:05.657Z
 ---
 
 ## The three tells of crammed prose
@@ -60,7 +62,7 @@ beats any amount of restating the goal. Where that cannot be written down,
 delegate the mechanical, verifiable half (semicolon key-chains into bullet
 lists; splitting a genuinely multi-idea paragraph) and keep the rest.
 Structural work with a machine-checkable exit condition delegates fine — the
-`raw_nodes.py` split with "`check_line_limits.sh` must exit 0" came back
+`raw_nodes.py` split with "the size gate must exit 0" came back
 correct on the first try. Whatever comes back, read the full diff before
 reporting it as done; "agent reported success" is not verification. See
 [[green-is-not-evidence]] for the same evidence-over-assertion instinct.

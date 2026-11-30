@@ -1,11 +1,11 @@
 ---
 name: strategic-pivot
-description: "Edify's future direction and the 2026-05 teardown — what survives, what dies, why"
+description: "2026-05 teardown: ecosystem (superpowers + autoMemory) replaces the homegrown system; future = Lean-assisted requirements tracking. What survives/dies. **Partially reversed 2026-08-04.** No `edify-cli` package: the markdown fixer and token counter are stdlib scripts in `bin/`."
 metadata: 
   node_type: memory
   type: project
   originSessionId: 1cfcebae-b2e5-43e1-99ee-04cbc829bfa9
-  modified: 2026-08-04T13:24:42.554Z
+  modified: 2026-11-28T21:10:50.547Z
 ---
 
 Decided 2026-05-23. Edify's homegrown workflow system is being torn down because the ecosystem caught up: **superpowers** is now the baseline process skillset, and Anthropic's **autoMemory** replaces the entire recall/active-recall/codify/memory-index subsystem.
@@ -25,7 +25,7 @@ Follow-ups RESOLVED 2026-05-23: venv repaired via `uv sync --reinstall` (stale `
 **Survives the teardown:**
 - 7 prose skills: `handoff`, `brief`, `proof`, `ground`, `prioritize`, `requirements`, `deliverable-review` — framework-agnostic, battle-tested. `requirements` becomes the *seed* of the new mission (rebuilt around formalization + tracking, not just decoupled). `deliverable-review`/`requirements` are currently coupled to `plans/<name>/` layout + planstate + corrector subagents — must be decoupled.
 - ~~`token-efficient-bash`~~ (deleted 2026-07-16 — superseded by harness change + shell-gotchas + cwd-safety; see [[plugin-transition-eval]]).
-- 3 standalone CLI tools (no task-system coupling, persisting need): **markdown postprocessor**, **token counter**, **session-log scraper** (`extraction.py`). `edify-cli` survives as a slim package around these.
+- 3 standalone CLI tools (no task-system coupling, persisting need): **markdown postprocessor**, **token counter**, **session-log scraper** (`extraction.py`). There is no `edify-cli` package: the markdown fixer and token counter ship as stdlib scripts in `bin/` with modules in `lib/`.
 - Salvage-for-thinking (proto-work for formal requirements, even as pipeline plumbing is cut): `system-property-tracing`, `invariant-tracking`, `decision-drift-audit`, `markdown-ast-parser`, `prototypes` (diagnoses what the old scraper got wrong).
 
 **Dies:** the `design→runbook→orchestrate` pipeline + ~25 skills, the recall subsystem, the session.md task-model (should have used gh issues / Notion instead of growing its own), `worktree` (main value was submodule handling — unneeded, little used), and all their CLI plumbing (recall/when, worktree, planstate, session, validation, statusline, git, hooks, compose/discovery/filtering/paths/user_config). `model`/`account`/`statusline` were incomplete unused reimplementations of shell scripts in `../home`. CLAUDE.md collapses to ~9 behavioral fragments (communication, [[pushback→ground]], no-confabulation, no-estimates, error-handling, code-removal, source-not-generated, tmp-directory, token-economy).

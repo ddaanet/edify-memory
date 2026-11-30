@@ -1,15 +1,15 @@
 ---
 name: distribution-published
-description: "edify has no user base, so compatibility is never a reason to keep anything; and the PyPI first-upload token rule for a new project"
+description: "No user base (the plugin is in the marketplace, not consumed) — compatibility never justifies keeping anything; PyPI first-upload token rule for a new project."
 metadata: 
   node_type: memory
   type: project
   originSessionId: af34ef60-1ce0-4bf5-afdf-51883d81f3b8
-  modified: 2026-08-28T08:40:26.269Z
+  modified: 2026-11-28T19:18:07.094Z
 ---
 
-**Edify has no user base.** `edify-cli` is on PyPI and the plugin is in the
-`claude-plugins` marketplace, but nothing except this repo installs either.
+**Edify has no user base.** The plugin is in the `claude-plugins` marketplace, but nothing except this
+repo installs it.
 Compatibility with other Claude Code versions or other installs is therefore
 never a reason to keep something: breaking changes, capability strips and
 format changes are free, and are decided on what is correct for the harness in
