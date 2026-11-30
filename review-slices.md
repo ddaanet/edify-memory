@@ -86,4 +86,4 @@ an intermediate state. Verify after the fact with
 <main>/.venv/bin/python -m pytest)`. PYTHONPATH wins over the editable install,
 so the worktree's own sources are what get imported.
 
-Related: [[line-caps]] for what a slice's size is being measured against.
+`craft:plan-contracts` gives the size caps a slice is measured against.

@@ -20,5 +20,5 @@ no macOS CI; my human partner runs the suite on macOS manually, periodically.
 any shell (`.sh`, justfile recipes, hooks, bats) — it covers the GNU/BSD
 divergences, bash 3.2 limits and hook-environment traps. Where a claim about
 BSD behaviour cannot be verified here, pin robustness in a test (a padded-`wc` shim) and state the residual bound in a comment rather than implying coverage. A pending manual macOS run
-settles such comments as verified or deleted. See [[line-caps]] for the line
-gate the padding guard belongs to.
+settles such comments as verified or deleted. The padding guard
+belongs to `home`'s line gate ([[python-standards]]).

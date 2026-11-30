@@ -37,8 +37,7 @@ work): a **CLI/skill that wraps CrossHair in an iterative repair loop with
 human-in-the-loop intent disambiguation**. Contribution = engineering + the
 ask-on-ambiguity discipline, de-risked by the research.
 
-**Supersedes the requirements-skill rebuild** that [[strategic-pivot]] called
-"the seed of the new mission": intent-capture now lives *inside* this loop, so
+**Supersedes the planned `requirements`-skill rebuild**: intent-capture now lives *inside* this loop, so
 the old `requirements` decouple/rebuild thread is closed, not pursued.
 
 **Billing note (for the deferred eval harness):** a hand-rolled API-key harness

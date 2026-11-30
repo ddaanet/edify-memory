@@ -48,4 +48,4 @@ justfiles; edify's own justfile exports PATH inside each recipe instead):
   for red/green TDD iteration; `precommit`/`release` enforce them plus the
   size cap.
 
-Related: [[line-caps]] for what to do when a file hits the size gate.
+When a file hits the size gate, `craft:plan-contracts` says how to split it.

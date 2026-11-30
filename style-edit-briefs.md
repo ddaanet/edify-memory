@@ -28,7 +28,7 @@ explanatory colon is load-bearing — `Not its own table — nested JSON inside
 for limp and is a regression. Context paragraphs go *before* a test docstring's
 `When:`/`Then:` block, never after. If the pass pushes a file past its line
 cap, split the module along an existing seam rather than shaving the prose back
-to fit — see [[line-caps]].
+to fit — see `craft:plan-contracts`.
 
 ## A style brief that states only the goal gets find-and-replace
 
