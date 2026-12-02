@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: reference
   originSessionId: bc3d74bc-b5a8-435b-8d74-3cfa28bc27a6
-  modified: 2026-09-02T15:06:18.065Z
+  modified: 2026-12-02T16:23:54.833Z
 ---
 
 A marketplace entry's `github` source type resolves the **repo root** and
@@ -36,9 +36,10 @@ the publishing repo, where the plugin is loaded from a local path and works.
   version, so correcting the source under an unchanged version re-fetches
   nothing. `/plugin uninstall` then `/plugin install`, or bump the version.
   See [[stale-plugin-code]] for the rest of that keying.
-- Sparse checkout also sidesteps [[plugin-recurse-clone]]: `github` clones the
+- Sparse checkout also sidesteps the submodule clone abort: `github` clones the
   whole repo `--recurse-submodules`, so a private or SSH-url submodule breaks
-  install for everyone; `git-subdir` never fetches it.
+  install for everyone; `git-subdir` never fetches it. The abort is covered in
+  `plugin-craft:plugin-creation`, `references/install-and-config.md`.
 - **A release script that writes the entry must know the subdirectory.** Derive
   it from the manifest path (`dirname $(dirname "$manifest")`, `.` at the root)
   and emit `github` or `git-subdir` accordingly. Guard the *existing* entry too

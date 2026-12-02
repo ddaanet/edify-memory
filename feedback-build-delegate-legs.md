@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 4fb27c8c-dde4-4794-ada5-01579b2f9835
-  modified: 2026-10-07T13:05:53.641Z
+  modified: 2026-12-02T16:21:49.757Z
 ---
 
 When `/build` runs in a delegated `general-purpose` opus orchestrator:
@@ -33,4 +33,4 @@ after a stop that orphaned an in-flight test review.
 
 **How to apply:** put all three in every build-delegate prompt, and name the
 leg report (`plans/<job>/reports/build-legN.md`) as the hand-off artefact. See
-[[cc-nested-subagent-spawning]].
+the skill `edify:dispatch` (`references/cc-nested-subagent-spawning.md`).

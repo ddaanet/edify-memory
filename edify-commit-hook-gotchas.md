@@ -5,19 +5,18 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 4999475a-c8cc-4142-9a21-cb94ed911b38
-  modified: 2026-09-02T08:33:00.790Z
+  modified: 2026-12-02T16:21:47.984Z
 ---
 
 Three commit-time hook behaviors in the edify parent repo, learned the hard
 way 2026-07-16. They interact, so a naive `git commit` can half-succeed.
 
-**gitmoji commit-msg rejects unrecognized subjects.** The parent's gitmoji
-commit-msg hook demands either a standard gitmoji or a conventional prefix
-(`build|chore|ci|docs|feat|fix|hotfix|perf|refactor|release|revert|style|test`,
-which it rewrites to emoji). `♻️` and `🔥` pass; **`🗑️` was rejected** ("Missing
-or malformed conventional commit prefix"). Pick a recognized emoji or a
-conventional prefix. The `plugin` submodule has *no* gitmoji hook — any subject
-commits there.
+**gitmoji commit-msg rejects any subject that does not start with a
+conventional prefix.** Write `type[(scope)][!]: description` with type one of
+`build|chore|ci|docs|feat|fix|hotfix|perf|refactor|release|revert|style|test`
+and no emoji; the hook rewrites it to the emoji. A hand-typed emoji is rejected
+unless the hook maps it: `🔥` and `🗑️` were rejected ("Missing or malformed
+conventional commit prefix"). Never type the emoji.
 
 **The rewrite means no stored subject ever carries the prefix.** `feat: x`
 is stored as `✨ x`, `refactor: x` as `♻️ x`. Anything that later greps
